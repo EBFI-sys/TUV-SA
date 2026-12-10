@@ -1,4 +1,5 @@
-import { BLUE, CROP, G_OPEN, PATH_BLUE, PATH_RED, PATH_SHIELD, RED } from "./logo-paths";
+import { BLUE, G_OPEN, PATH_BLUE, PATH_RED, PATH_SHIELD, RED } from "./logo-paths";
+import { BARS, CROP } from "./logo-geometry";
 
 export type LogoVariant = "full" | "mark" | "lockup" | "shield";
 export type LogoTone = "color" | "white";
@@ -12,7 +13,8 @@ function art(tone: LogoTone, withBlue = true) {
     `<path fill="#FFFFFF" d="${PATH_SHIELD}"/>` +
     (withBlue ? `<path fill="${blue}" d="${PATH_BLUE}"/>` : "") +
     `<path fill="${RED}" d="${PATH_RED}"/>` +
-    `</g>`
+    `</g>` +
+    (withBlue ? BARS.map((pts) => `<polygon fill="${blue}" points="${pts}"/>`).join("") : "")
   );
 }
 
