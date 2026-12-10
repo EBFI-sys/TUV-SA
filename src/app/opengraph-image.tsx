@@ -12,7 +12,7 @@ export default function Image() {
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 80, background: "linear-gradient(135deg,#061A33,#0B2A52)", color: "#fff" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={logo} height={240} width={Math.round(240 * (3628 / 1930))} alt="" />
+        <img src={logo} height={240} width={Math.round(240 * (3878 / 1970))} alt="" />
         <div style={{ display: "flex", flexDirection: "column", fontSize: 46, fontWeight: 700, lineHeight: 1.15 }}>
           <span>Inspection, certification and testing.</span>
           <span style={{ color: "#8FB8E8" }}>One TÜV partner, worldwide.</span>
